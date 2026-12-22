@@ -1,0 +1,15 @@
+.DS_Store
+*.log
+token
+secrets.h
+*.local
+run/
+build/
+target/
+__pycache__/
+*.pyc
+*.zip
+*.app/
+last-jump-board.png
+jump-continuous.log
+jump-last.log

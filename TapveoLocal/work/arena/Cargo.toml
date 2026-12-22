@@ -1,0 +1,6 @@
+[package]
+name="arena"
+version="0.1.0"
+edition="2021"
+[dependencies]
+image={version="0.25",default-features=false,features=["jpeg","png"]}

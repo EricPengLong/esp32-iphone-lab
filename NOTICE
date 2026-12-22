@@ -1,0 +1,16 @@
+ESP32-S3 控制 iPhone：真机自动化实验室
+Copyright 2026 EricPeng
+
+本产品包含以下来源的内容：
+
+1. TapveoLocal/ 下的本地自动化快照、启动脚本、实验存档及 docs/ 下的图文实录
+   Copyright 2026 EricPeng，依据 Apache License 2.0 授权。
+
+2. 运行时依赖（未包含在本仓库源码中）：
+   - tapveo/core（https://github.com/tapveo/core），Apache License 2.0，
+     Copyright 由上游作者持有。本仓库仅引用其公开仓库与编译产物接口，
+     并在 TapveoLocal/docs/Tapveo-LICENSE.txt 附带许可证文本供参考。
+   - UxPlay、GStreamer、AirPlay 相关第三方组件，各自遵循其原始许可，
+     需由使用者自行安装，未随本仓库分发。
+
+3. 实验记录中引用的公开网页与价格信息，版权归原网站所有，仅作事实引用。
